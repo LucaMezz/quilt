@@ -22,24 +22,24 @@
         "test:fuzz": "schemathesis run openapi.json"
     },
     "dependencies": {
-        "@orpc/openapi": "^1.15.6",
-        "@orpc/server": "^1.15.7",
-        "@orpc/zod": "^1.15.6",
+        "@orpc/openapi": "^1.17.3",
+        "@orpc/server": "^1.17.3",
+        "@orpc/zod": "^1.17.3",
         "@quilt/auth": "workspace:*",
         "@quilt/db": "workspace:*",
         "@quilt/storage": "workspace:*",
         "drizzle-orm": "1.0.0-rc.5",
-        "sharp": "^0.35.5",
+        "sharp": "^0.35.6",
         "zod": "^4.5.4"
     },
     "devDependencies": {
         "@quilt/config": "workspace:*",
-        "@types/node": "^26.6.5",
-        "@vitest/coverage-v8": "^5.0.5",
-        "fast-check": "^4.10.2",
+        "@types/node": "^26.6.11",
+        "@vitest/coverage-v8": "^5.1.2",
+        "fast-check": "^4.11.0",
         "tsx": "^4.23.15",
         "typescript": "^7.0.2",
-        "varlock": "1.23.0",
-        "vitest": "^5.0.5"
+        "varlock": "1.25.0",
+        "vitest": "^5.1.2"
     }
 }

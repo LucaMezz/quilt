@@ -14,10 +14,10 @@
     },
     "devDependencies": {
         "@quilt/config": "workspace:*",
-        "typescript": "^7.0.2",
-        "vitest": "^5.0.5"
+        "typescript": "^7.1.2",
+        "vitest": "^5.1.2"
     },
     "dependencies": {
-        "@kubernetes/client-node": "^2.0.0"
+        "@kubernetes/client-node": "^2.0.3"
     }
 }
